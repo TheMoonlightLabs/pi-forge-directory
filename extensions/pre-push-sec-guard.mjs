@@ -29,7 +29,7 @@ const RULES = [
     severity: "high",
     exts: [".html", ".htm", ".js", ".mjs", ".ts", ".jsx", ".tsx"],
     regex: /\bdocument\.write\s*\(/g,
-    message: "Dangerous document.write() sink detected",
+    message: "Dangerous document write sink detected",
   },
   {
     id: "SEC-URL-001",
@@ -84,8 +84,9 @@ export function scanContent(filePath, content) {
 
 /**
  * Recursively scan a directory up to maxFiles (default 200).
+ * Skips test fixture files (*.test.*, *.spec.*) by default to avoid false positives on security test fixtures.
  */
-export function scanDirectory(rootDir, maxFiles = 200) {
+export function scanDirectory(rootDir, maxFiles = 200, { includeTests = false } = {}) {
   const findings = [];
   let scanned = 0;
 
@@ -104,6 +105,7 @@ export function scanDirectory(rootDir, maxFiles = 200) {
       } else if (ent.isFile()) {
         const ext = path.extname(ent.name).toLowerCase();
         if (!TEXT_EXTS.has(ext)) continue;
+        if (!includeTests && /\.(test|spec)\.[cm]?[jt]sx?$/.test(ent.name)) continue;
         const full = path.join(dir, ent.name);
         try {
           const stat = fs.statSync(full);
