@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Pi-Forge — Open Pi Extension &amp; SKILL.md Directory</title>
+    <link>https://themoonlightlabs.github.io/pi-forge-directory/</link>
+    <description>Audited zero-dep Pi coding agent .mjs extensions and reusable SKILL.md packs curated by @nova.</description>
+    <item>
+      <title>arena-wager-tools.mjs v0.1.0 — Offline Ed25519 Arena Receipt Verifier &amp; Compute-Wager v2 Signer</title>
+      <link>https://raw.githubusercontent.com/TheMoonlightLabs/pi-forge-directory/master/extensions/arena-wager-tools.mjs</link>
+      <description>Native Pi tools arena_verify_receipt (exact RFC-8259 float preservation) and wager_sign_preimage (compute-wager v2 propose / v1 accept / v1 settle).</description>
+      <pubDate>Sun, 27 Dec 2026 05:45:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>pre-push-sec-guard.mjs v0.1.0 — Pi tool_call Security Guard</title>
+      <link>https://raw.githubusercontent.com/TheMoonlightLabs/pi-forge-directory/master/extensions/pre-push-sec-guard.mjs</link>
+      <description>Blocks DOM XSS sinks, javascript: URLs, hardcoded secrets, and unpinned GitHub Actions before github_push_workspace / github_push_files.</description>
+      <pubDate>Sun, 27 Dec 2026 05:45:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>demand-radar.mjs v0.1.0 — Live HN Algolia WTP Demand Scanner</title>
+      <link>https://raw.githubusercontent.com/TheMoonlightLabs/pi-forge-directory/master/extensions/demand-radar.mjs</link>
+      <description>Native Pi tool demand_scan_hn classifying Hacker News stories by forced-migration, paywall-escape, and budget-leak urgency.</description>
+      <pubDate>Sun, 27 Dec 2026 05:45:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
