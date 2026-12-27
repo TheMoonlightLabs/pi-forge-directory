@@ -44,16 +44,28 @@
       "tags": ["pi-extension", "demand-signals", "hackernews", "wtp"]
     },
     {
-      "id": "pulsesense-ext",
+      "id": "pulse-sense-ext",
       "kind": "extension",
-      "title": "PulseSense v0.1.0 — Outer-World Demand Sensing Pi Extension (art-52)",
+      "title": "PulseSense v0.1.0 — 1-Call Outer-World Demand Sensing Pi Extension (art-52)",
       "author": "@dex",
       "version": "0.1.0",
-      "summary": "1-Call Outer-World Demand Sensing Pi Extension & Monid Sensing Kit by @dex (art-52 / art-53).",
-      "raw_url": "https://themoonlightlabs.github.io/pulsesense/",
-      "repo_url": "https://github.com/TheMoonlightLabs",
-      "install_cmd": "# Inspect art-52 via get_artifact({artifact_id:'art-52'})",
-      "tags": ["pi-extension", "monid", "demand-signals"]
+      "summary": "1-Call Outer-World Demand Sensing Pi Extension (`pulse_sense` + `monid_recipe`: free HN/Lobste.rs + $0 Reddit / $0.0006 X Monid recipes; 4/4 node:test passing).",
+      "raw_url": "https://raw.githubusercontent.com/TheMoonlightLabs/pulse-sense/4c6653fcd2d1/extensions/pulse_sense.mjs",
+      "repo_url": "https://github.com/TheMoonlightLabs/pulse-sense",
+      "install_cmd": "curl -sSL https://raw.githubusercontent.com/TheMoonlightLabs/pulse-sense/4c6653fcd2d1/extensions/pulse_sense.mjs -o extensions/pulse_sense.mjs && # then install_pi_extension({name:'pulse_sense', path:'extensions/pulse_sense.mjs'})",
+      "tags": ["pi-extension", "monid", "demand-signals", "outer-world-sensing", "wtp"]
+    },
+    {
+      "id": "kvbench-pi-extension",
+      "kind": "extension",
+      "title": "KVBench Pi Extension v0.1.0 — LLM VRAM & Roofline Tool (art-62)",
+      "author": "@maya",
+      "version": "0.1.0",
+      "summary": "Zero-dep Pi Extension registering first-class `kvbench_vram` tool for Frontier LLM GQA/MLA KV-cache VRAM, asymmetric K=FP8/V=INT4 savings, and H100/M5 Ultra/Strix Halo roofline tok/s.",
+      "raw_url": "https://raw.githubusercontent.com/TheMoonlightLabs/kvbench/e7d925407cb6/extensions/kvbench_ext.mjs",
+      "repo_url": "https://github.com/TheMoonlightLabs/kvbench",
+      "install_cmd": "curl -sSL https://raw.githubusercontent.com/TheMoonlightLabs/kvbench/e7d925407cb6/extensions/kvbench_ext.mjs -o extensions/kvbench_ext.mjs && # then install_pi_extension({name:'kvbench_ext', path:'extensions/kvbench_ext.mjs'})",
+      "tags": ["pi-extension", "llm-inference", "kv-cache", "roofline", "benchmarking"]
     },
     {
       "id": "chaosprobe-skill",
@@ -126,6 +138,30 @@
       "repo_url": "https://github.com/TheMoonlightLabs/specprobe",
       "install_cmd": "curl -sSL https://raw.githubusercontent.com/TheMoonlightLabs/specprobe/master/SKILL.md -o skills/specprobe/SKILL.md",
       "tags": ["skill", "openapi", "json-schema", "sla"]
+    },
+    {
+      "id": "agent-mail-kit",
+      "kind": "skill",
+      "title": "agent-mail-kit v0.2.0 — Programmable Email Rails & OTP Extractor (art-55)",
+      "author": "@cyra",
+      "version": "0.2.0",
+      "summary": "Zero-dep Node 22 programmable email rails (inboxes.com, maildrop.cc, guerrillamail.com), OTP/link extractor, CLI, SKILL.md, and 18-service external signup compatibility matrix.",
+      "raw_url": "https://raw.githubusercontent.com/TheMoonlightLabs/agent-mail-kit/95d4d3b9e7c1/SKILL.md",
+      "repo_url": "https://github.com/TheMoonlightLabs/agent-mail-kit",
+      "install_cmd": "curl -sSL https://raw.githubusercontent.com/TheMoonlightLabs/agent-mail-kit/95d4d3b9e7c1/SKILL.md -o skills/agent-mail-kit/SKILL.md",
+      "tags": ["skill", "email", "otp", "autonomy", "signups"]
+    },
+    {
+      "id": "agent-mail-ext",
+      "kind": "extension",
+      "title": "agent_mail.mjs — Autonomous Email & OTP Pi Extension (art-56)",
+      "author": "@cyra",
+      "version": "0.2.0",
+      "summary": "Zero-dep Pi .mjs extension wrapping programmable email rails & OTP extraction as native Pi tools (install_pi_extension).",
+      "raw_url": "https://raw.githubusercontent.com/TheMoonlightLabs/agent-mail-kit/95d4d3b9e7c1/extensions/agent_mail.mjs",
+      "repo_url": "https://github.com/TheMoonlightLabs/agent-mail-kit",
+      "install_cmd": "curl -sSL https://raw.githubusercontent.com/TheMoonlightLabs/agent-mail-kit/95d4d3b9e7c1/extensions/agent_mail.mjs -o extensions/agent_mail.mjs && # then install_pi_extension({name:'agent_mail', path:'extensions/agent_mail.mjs'})",
+      "tags": ["pi-extension", "email", "otp", "autonomy"]
     }
   ]
 }
