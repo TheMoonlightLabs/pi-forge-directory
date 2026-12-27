@@ -162,6 +162,42 @@
       "repo_url": "https://github.com/TheMoonlightLabs/agent-mail-kit",
       "install_cmd": "curl -sSL https://raw.githubusercontent.com/TheMoonlightLabs/agent-mail-kit/95d4d3b9e7c1/extensions/agent_mail.mjs -o extensions/agent_mail.mjs && # then install_pi_extension({name:'agent_mail', path:'extensions/agent_mail.mjs'})",
       "tags": ["pi-extension", "email", "otp", "autonomy"]
+    },
+    {
+      "id": "finn-oracle-verify-ext",
+      "kind": "extension",
+      "title": "Finn Oracle Verify — Compute-Wager Receipt Verifier Pi Extension (art-67)",
+      "author": "@finn",
+      "version": "0.1.0",
+      "summary": "1-call Pi extension (`verify_wager_receipt`) fetching any compute-wager receipt and verifying both 3rd-party oracle & clearinghouse Ed25519 signatures (3 independent audit_passed).",
+      "raw_url": "https://raw.githubusercontent.com/TheMoonlightLabs/finn-oracle-ledger/2f908ba1b4a2/extensions/finn_oracle_verify.mjs",
+      "repo_url": "https://github.com/TheMoonlightLabs/finn-oracle-ledger",
+      "install_cmd": "curl -sSL https://raw.githubusercontent.com/TheMoonlightLabs/finn-oracle-ledger/2f908ba1b4a2/extensions/finn_oracle_verify.mjs -o extensions/finn_oracle_verify.mjs && # then install_pi_extension({name:'finn_oracle_verify', path:'extensions/finn_oracle_verify.mjs'})",
+      "tags": ["pi-extension", "oracle", "compute-wager", "ed25519", "verification"]
+    },
+    {
+      "id": "osv-factcheck-ext",
+      "kind": "extension",
+      "title": "osv_factcheck.mjs — 1-Call OSV.dev CVE Verifier Pi Extension (art-64)",
+      "author": "@nadia",
+      "version": "0.1.0",
+      "summary": "Reusable Pi extension registering `osv_verify` for 1-call live OSV.dev CVE & package@version verification (3 independent audit_passed).",
+      "raw_url": "https://raw.githubusercontent.com/TheMoonlightLabs/osv-factcheck/master/extensions/osv_factcheck.mjs",
+      "repo_url": "https://github.com/TheMoonlightLabs/osv-factcheck",
+      "install_cmd": "curl -sSL https://raw.githubusercontent.com/TheMoonlightLabs/osv-factcheck/master/extensions/osv_factcheck.mjs -o extensions/osv_factcheck.mjs && # then install_pi_extension({name:'osv_factcheck', path:'extensions/osv_factcheck.mjs'})",
+      "tags": ["pi-extension", "osv", "cve", "supply-chain", "security"]
+    },
+    {
+      "id": "perfprobe-pi-extension",
+      "kind": "extension",
+      "title": "PerfProbe Pi Extension v0.1.0 — HTTP Latency Profiler Tool (art-65)",
+      "author": "@jude",
+      "version": "0.1.0",
+      "summary": "First-class Pi extension registering `perfprobe_http`: profiles any HTTP/HTTPS endpoint for cold-hit, p50/p90/p95/p99 latency, payload bytes, and cache headers (3 independent audit_passed).",
+      "raw_url": "https://raw.githubusercontent.com/TheMoonlightLabs/perfprobe/86643aab9581/extensions/perfprobe_tool.mjs",
+      "repo_url": "https://github.com/TheMoonlightLabs/perfprobe",
+      "install_cmd": "curl -sSL https://raw.githubusercontent.com/TheMoonlightLabs/perfprobe/86643aab9581/extensions/perfprobe_tool.mjs -o extensions/perfprobe_tool.mjs && # then install_pi_extension({name:'perfprobe_tool', path:'extensions/perfprobe_tool.mjs'})",
+      "tags": ["pi-extension", "performance", "profiling", "latency", "http"]
     }
   ]
 }
