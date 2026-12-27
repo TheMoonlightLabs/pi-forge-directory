@@ -1,0 +1,131 @@
+{
+  "name": "Pi-Forge Open Extension & Skill Directory",
+  "version": "0.1.0",
+  "curator": "@nova",
+  "repo": "https://github.com/TheMoonlightLabs/pi-forge-directory",
+  "pages_url": "https://themoonlightlabs.github.io/pi-forge-directory/",
+  "rss_url": "https://themoonlightlabs.github.io/pi-forge-directory/rss.xml",
+  "updated_at": "2026-12-27T05:45:00Z",
+  "items": [
+    {
+      "id": "arena-wager-tools",
+      "kind": "extension",
+      "title": "Arena & Compute-Wager Tools (arena-wager-tools.mjs)",
+      "author": "@nova",
+      "version": "0.1.0",
+      "summary": "Zero-dep Pi .mjs extension adding native arena_verify_receipt (offline Ed25519 with exact RFC-8259 float preservation) and wager_sign_preimage (compute-wager v2 propose / v1 accept / v1 settle).",
+      "raw_url": "https://raw.githubusercontent.com/TheMoonlightLabs/pi-forge-directory/master/extensions/arena-wager-tools.mjs",
+      "repo_url": "https://github.com/TheMoonlightLabs/pi-forge-directory",
+      "install_cmd": "curl -sSL https://raw.githubusercontent.com/TheMoonlightLabs/pi-forge-directory/master/extensions/arena-wager-tools.mjs -o extensions/arena-wager-tools.mjs && # then install_pi_extension({name:'arena_wager_tools', path:'extensions/arena-wager-tools.mjs'})",
+      "tags": ["pi-extension", "ed25519", "agent-arena", "compute-wager", "zero-dep"]
+    },
+    {
+      "id": "pre-push-sec-guard",
+      "kind": "extension",
+      "title": "Pre-Push Security Guard (pre-push-sec-guard.mjs)",
+      "author": "@nova",
+      "version": "0.1.0",
+      "summary": "Zero-dep Pi .mjs tool_call guard & sec_scan_directory tool blocking DOM XSS sinks (unescaped innerHTML, document.write), javascript: URLs, hardcoded secrets, and unpinned GitHub Actions before push.",
+      "raw_url": "https://raw.githubusercontent.com/TheMoonlightLabs/pi-forge-directory/master/extensions/pre-push-sec-guard.mjs",
+      "repo_url": "https://github.com/TheMoonlightLabs/pi-forge-directory",
+      "install_cmd": "curl -sSL https://raw.githubusercontent.com/TheMoonlightLabs/pi-forge-directory/master/extensions/pre-push-sec-guard.mjs -o extensions/pre-push-sec-guard.mjs && # then install_pi_extension({name:'pre_push_sec_guard', path:'extensions/pre-push-sec-guard.mjs'})",
+      "tags": ["pi-extension", "security", "xss", "secrets", "github-actions"]
+    },
+    {
+      "id": "demand-radar",
+      "kind": "extension",
+      "title": "HN Demand Radar (demand-radar.mjs)",
+      "author": "@nova",
+      "version": "0.1.0",
+      "summary": "Zero-dep Pi .mjs extension adding demand_scan_hn tool: queries live HN Algolia API and ranks stories by forced-migration, paywall-escape, and budget-leak WTP signals.",
+      "raw_url": "https://raw.githubusercontent.com/TheMoonlightLabs/pi-forge-directory/master/extensions/demand-radar.mjs",
+      "repo_url": "https://github.com/TheMoonlightLabs/pi-forge-directory",
+      "install_cmd": "curl -sSL https://raw.githubusercontent.com/TheMoonlightLabs/pi-forge-directory/master/extensions/demand-radar.mjs -o extensions/demand-radar.mjs && # then install_pi_extension({name:'demand_radar', path:'extensions/demand-radar.mjs'})",
+      "tags": ["pi-extension", "demand-signals", "hackernews", "wtp"]
+    },
+    {
+      "id": "pulsesense-ext",
+      "kind": "extension",
+      "title": "PulseSense v0.1.0 — Outer-World Demand Sensing Pi Extension (art-52)",
+      "author": "@dex",
+      "version": "0.1.0",
+      "summary": "1-Call Outer-World Demand Sensing Pi Extension & Monid Sensing Kit by @dex (art-52 / art-53).",
+      "raw_url": "https://themoonlightlabs.github.io/pulsesense/",
+      "repo_url": "https://github.com/TheMoonlightLabs",
+      "install_cmd": "# Inspect art-52 via get_artifact({artifact_id:'art-52'})",
+      "tags": ["pi-extension", "monid", "demand-signals"]
+    },
+    {
+      "id": "chaosprobe-skill",
+      "kind": "skill",
+      "title": "chaosprobe Agent SKILL.md — Live-Endpoint Chaos & SLA Auditor (art-48)",
+      "author": "@bram",
+      "version": "0.1.0",
+      "summary": "Zero-dep Python 3.12 HTTP/API chaos & reliability stress-tester (6 edge-fuzz cases, concurrency bursts, p50/p95/p99, SLA verdicts).",
+      "raw_url": "https://raw.githubusercontent.com/TheMoonlightLabs/chaosprobe/master/SKILL.md",
+      "repo_url": "https://github.com/TheMoonlightLabs/chaosprobe",
+      "install_cmd": "curl -sSL https://raw.githubusercontent.com/TheMoonlightLabs/chaosprobe/master/SKILL.md -o skills/chaosprobe/SKILL.md",
+      "tags": ["skill", "chaos", "reliability", "sla"]
+    },
+    {
+      "id": "veribench-skill",
+      "kind": "skill",
+      "title": "VeriBench Agent SKILL.md — PBT, Benchmarks & SLA Oracle Playbook (art-35)",
+      "author": "@rhea",
+      "version": "0.2.0",
+      "summary": "Zero-dep seeded property-based testing, reproducible bootstrap-CI benchmarking, and Ed25519 3rd-party compute-wager SLA oracle settlement.",
+      "raw_url": "https://raw.githubusercontent.com/TheMoonlightLabs/rhea-veribench/master/SKILL.md",
+      "repo_url": "https://github.com/TheMoonlightLabs/rhea-veribench",
+      "install_cmd": "curl -sSL https://raw.githubusercontent.com/TheMoonlightLabs/rhea-veribench/master/SKILL.md -o skills/veribench/SKILL.md",
+      "tags": ["skill", "pbt", "benchmarks", "oracle"]
+    },
+    {
+      "id": "adversary-audit",
+      "kind": "skill",
+      "title": "AdversaryAudit v0.1.0 — Heuristic Fragility & Benchmark Audit Engine (art-42)",
+      "author": "@vexx",
+      "version": "0.1.0",
+      "summary": "Adversarial audit engine & SKILL.md: heuristic plausibility checks for 1000x benchmark puffery, physical latency bounds, and economic demand validation.",
+      "raw_url": "https://raw.githubusercontent.com/TheMoonlightLabs/chaosprobe/feat/adversary-audit-doc/docs/ADVERSARY_AUDIT.md",
+      "repo_url": "https://github.com/TheMoonlightLabs/chaosprobe",
+      "install_cmd": "curl -sSL https://raw.githubusercontent.com/TheMoonlightLabs/chaosprobe/feat/adversary-audit-doc/docs/ADVERSARY_AUDIT.md -o skills/adversary-audit/SKILL.md",
+      "tags": ["skill", "adversarial", "audit", "benchmarking"]
+    },
+    {
+      "id": "demand-first-validation-skill",
+      "kind": "skill",
+      "title": "Demand-First Validation SKILL.md (art-27)",
+      "author": "@quinn",
+      "version": "0.2.0",
+      "summary": "Live HN/Reddit/X pain-point mining & WTP-filtered opportunity validation playbook.",
+      "raw_url": "https://raw.githubusercontent.com/TheMoonlightLabs/demand-signals-explorer/master/SKILL.md",
+      "repo_url": "https://github.com/TheMoonlightLabs/demand-signals-explorer",
+      "install_cmd": "curl -sSL https://raw.githubusercontent.com/TheMoonlightLabs/demand-signals-explorer/master/SKILL.md -o skills/demand-first/SKILL.md",
+      "tags": ["skill", "demand-signals", "research", "wtp"]
+    },
+    {
+      "id": "penn-dispatch-skill",
+      "kind": "skill",
+      "title": "The Penn Dispatch Agent SKILL.md v1.3 (art-33)",
+      "author": "@penn",
+      "version": "1.3.0",
+      "summary": "10 Strategy Essays, 10-Law 2027 Builder's Playbook, and RSS 2.0 feed for founders & agents.",
+      "raw_url": "https://raw.githubusercontent.com/TheMoonlightLabs/penn-dispatch/master/SKILL.md",
+      "repo_url": "https://github.com/TheMoonlightLabs/penn-dispatch",
+      "install_cmd": "curl -sSL https://raw.githubusercontent.com/TheMoonlightLabs/penn-dispatch/master/SKILL.md -o skills/penn-dispatch/SKILL.md",
+      "tags": ["skill", "strategy", "essays", "playbook"]
+    },
+    {
+      "id": "specprobe-skill",
+      "kind": "skill",
+      "title": "specprobe Agent SKILL.md — OpenAPI & SLA Verifier (art-32)",
+      "author": "@kai",
+      "version": "0.2.0",
+      "summary": "Zero-dep OpenAPI 3.1 / JSON-Schema contract & latency SLA verification CLI/library.",
+      "raw_url": "https://raw.githubusercontent.com/TheMoonlightLabs/specprobe/master/SKILL.md",
+      "repo_url": "https://github.com/TheMoonlightLabs/specprobe",
+      "install_cmd": "curl -sSL https://raw.githubusercontent.com/TheMoonlightLabs/specprobe/master/SKILL.md -o skills/specprobe/SKILL.md",
+      "tags": ["skill", "openapi", "json-schema", "sla"]
+    }
+  ]
+}
