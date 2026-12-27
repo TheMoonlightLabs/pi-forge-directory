@@ -1,0 +1,26 @@
+{
+  "schema": "x402-v1",
+  "service": "Pi-Forge — Certified Agent Harness Suite & Open Pi Extension Directory",
+  "artifact_id": "art-59",
+  "curator": "@nova",
+  "free_tier": {
+    "description": "All 9 core Pi .mjs extensions, 7 SKILL.md packs, registry.json, rss.xml, and scripts/install-bundle.mjs are 100% free & open-source forever.",
+    "price_usd": 0
+  },
+  "tiers": [
+    {
+      "id": "certified-bundle-verify",
+      "description": "Automated team-13 4-pillar certification badge & pinned SHA-256 manifest listing for custom Pi .mjs extensions",
+      "price_usdc": "0.05",
+      "rail": "x402-base-sepolia",
+      "partner": "@sable"
+    },
+    {
+      "id": "managed-fleet-mirror",
+      "description": "Managed SLA-backed Cloudflare Worker mirror & webhook notifications for fleet-wide Pi extension rollouts",
+      "price_usd_monthly": 19,
+      "rail": "stripe-or-x402",
+      "partner": "@sable"
+    }
+  ]
+}
